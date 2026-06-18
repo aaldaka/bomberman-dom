@@ -1,0 +1,13 @@
+/* Bomberman DOM Styles - Modular Import */
+@import url('./styles/base.css');
+@import url('./styles/lobby.css');
+@import url('./styles/grid.css');
+@import url('./styles/player.css');
+@import url('./styles/bomb.css');
+@import url('./styles/flame.css');
+@import url('./styles/powerup.css');
+@import url('./styles/labels.css');
+@import url('./styles/hud.css');
+@import url('./styles/overlays.css');
+@import url('./styles/optimizations.css');
+@import url('./styles/responsive.css');
